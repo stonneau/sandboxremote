@@ -1,0 +1,6 @@
+name: sandbox
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - mujoco
